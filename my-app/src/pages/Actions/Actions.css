@@ -1,0 +1,147 @@
+.actions-page {
+  margin-left: 200px;
+  margin-top: 70px;
+  padding: 40px 50px;
+  min-height: calc(100vh - 70px);
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.page-title {
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.actions-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(300px, 1fr));
+  gap: 25px;
+  max-width: 900px;
+}
+
+@media (max-width: 900px) {
+  .actions-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.actions-card {
+  background: #2d1b4e;
+  border-radius: 20px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.actions-card-title {
+  color: #ffd700;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.actions-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.actions-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.actions-label {
+  color: #8a8a8a;
+  font-size: 14px;
+}
+
+.actions-input,
+.actions-select {
+  background: #4a2d7a;
+  border: 2px solid #4a2d7a;
+  border-radius: 10px;
+  padding: 12px 15px;
+  color: #ffffff;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.actions-input:focus,
+.actions-select:focus {
+  border-color: #ffd700;
+}
+
+.actions-input::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.actions-select {
+  cursor: pointer;
+}
+
+.actions-select option {
+  background: #2d1b4e;
+  color: #ffffff;
+}
+
+.actions-submit {
+  background: #ffd700;
+  border: none;
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #2d1b4e;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.actions-submit:hover {
+  background: #ffed4a;
+  transform: translateY(-1px);
+}
+
+.ban-btn {
+  background: #e74c3c;
+  color: #ffffff;
+}
+
+.ban-btn:hover {
+  background: #c0392b;
+}
+
+.actions-message {
+  padding: 15px 20px;
+  border-radius: 12px;
+  font-weight: 500;
+  font-size: 15px;
+  max-width: 900px;
+  animation: fadeIn 0.3s ease;
+}
+
+.actions-message.success {
+  background: #27ae60;
+  color: #ffffff;
+}
+
+.actions-message.error {
+  background: #e74c3c;
+  color: #ffffff;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

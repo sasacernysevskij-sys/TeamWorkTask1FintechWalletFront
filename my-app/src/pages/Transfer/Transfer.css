@@ -1,0 +1,126 @@
+.transfer-page {
+  margin-left: 200px;
+  margin-top: 70px;
+  padding: 40px 50px;
+  min-height: calc(100vh - 70px);
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.transfer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.page-title {
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.transfer-balance-inline {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #2d1b4e;
+  padding: 15px 25px;
+  border-radius: 15px;
+}
+
+.transfer-balance-label {
+  color: #8a8a8a;
+  font-size: 16px;
+}
+
+.transfer-balance-value {
+  color: #ffd700;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.transfer-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  max-width: 600px;
+}
+
+.transfer-field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.transfer-label {
+  color: #8a8a8a;
+  font-size: 16px;
+}
+
+.transfer-input {
+  background: #2d1b4e;
+  border: 2px solid #4a2d7a;
+  border-radius: 12px;
+  padding: 16px 20px;
+  color: #ffffff;
+  font-size: 18px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.transfer-input:focus {
+  border-color: #ffd700;
+}
+
+.transfer-input::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.transfer-submit {
+  background: #ffd700;
+  border: none;
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #2d1b4e;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  max-width: 600px;
+}
+
+.transfer-submit:hover {
+  background: #ffed4a;
+  transform: translateY(-2px);
+}
+
+.transfer-message {
+  padding: 15px 20px;
+  border-radius: 12px;
+  font-weight: 500;
+  font-size: 16px;
+  max-width: 600px;
+  animation: fadeIn 0.3s ease;
+}
+
+.transfer-message.success {
+  background: #27ae60;
+  color: #ffffff;
+}
+
+.transfer-message.error {
+  background: #e74c3c;
+  color: #ffffff;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

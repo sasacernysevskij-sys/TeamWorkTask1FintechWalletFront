@@ -1,0 +1,202 @@
+.auth-modal {
+  background: #2d1b4e;
+  border-radius: 20px;
+  padding: 30px;
+  width: 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.auth-tabs {
+  display: flex;
+  gap: 20px;
+}
+
+.auth-tab {
+  background: none;
+  border: none;
+  font-size: 18px;
+  font-weight: 500;
+  color: #8a8a8a;
+  cursor: pointer;
+  padding: 5px 0;
+  transition: color 0.3s;
+  position: relative;
+}
+
+.auth-tab:hover {
+  color: #ffffff;
+}
+
+.auth-tab.active {
+  color: #ffffff;
+}
+
+.auth-tab.active::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: #ffd700;
+  border-radius: 2px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.input-label {
+  color: #555;
+  font-size: 14px;
+}
+
+.auth-input {
+  background: #4a2d7a;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 15px;
+  color: #ffffff;
+  font-size: 16px;
+  outline: none;
+  transition: background 0.3s;
+}
+
+.auth-input:focus {
+  background: #5a3a8a;
+}
+
+.auth-input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.keep-signed {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  color: #ffd700;
+  font-size: 14px;
+  user-select: none;
+}
+
+.keep-signed input {
+  display: none;
+}
+
+.checkmark {
+  width: 18px;
+  height: 18px;
+  border: 2px solid #ffd700;
+  border-radius: 4px;
+  display: inline-block;
+  position: relative;
+  transition: background 0.3s;
+}
+
+.keep-signed input:checked + .checkmark {
+  background: #ffd700;
+}
+
+.keep-signed input:checked + .checkmark::after {
+  content: '✓';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #2d1b4e;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.auth-divider {
+  height: 1px;
+  background: #555;
+  width: 100%;
+}
+
+.forgot-password {
+  background: none;
+  border: none;
+  color: #8a8a8a;
+  font-size: 14px;
+  cursor: pointer;
+  transition: color 0.3s;
+  padding: 0;
+  text-align: left;
+}
+
+.forgot-password:hover {
+  color: #ffffff;
+}
+
+.auth-submit {
+  background: #ffd700;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #2d1b4e;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.auth-submit:hover {
+  background: #ffed4a;
+  transform: translateY(-1px);
+}
+
+.auth-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.auth-modal {
+  background: #2d1b4e;
+  border-radius: 20px;
+  padding: 30px;
+  width: 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.skip-button {
+  background: #e74c3c;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  margin-top: 5px;
+}
+
+.skip-button:hover {
+  background: #c0392b;
+  transform: translateY(-1px);
+}
